@@ -11,6 +11,27 @@ shop_system/
 ├── myPT3/   # Bootstrap UI — Responsive design with Bootstrap 3
 └── myPT4/   # Login & Auth — Session-based login, role-based access (Admin/Staff)
 ```
+## Screenshots
+
+<p align="center">
+  <img src="images/page_2.png" width="80%">
+  <br><em>Product Details Page</em>
+</p>
+
+<p align="center">
+  <img src="images/page_1.png" width="80%">
+  <br><em>Create Order Page</em>
+</p>
+
+<p align="center">
+  <img src="images/page_3.png" width="80%">
+  <br><em>Create Staff Page</em>
+</p>
+
+<p align="center">
+  <img src="images/page_4.png" width="80%">
+  <br><em>Create Product Page</em>
+</p>
 
 ### Feature Progression
 
