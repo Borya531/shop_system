@@ -1,0 +1,22 @@
+# ── Database credentials (NEVER commit real credentials!) ─────────────────────
+# After cloning, copy database.php and fill in your own server details.
+database.local.php
+.env
+.env.local
+*.env
+
+# ── macOS metadata ────────────────────────────────────────────────────────────
+.DS_Store
+__MACOSX/
+._*
+
+# ── Editor / IDE files ────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+
+# ── PHP logs & cache ──────────────────────────────────────────────────────────
+*.log
+/vendor/
